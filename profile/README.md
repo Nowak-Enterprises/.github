@@ -31,8 +31,8 @@ Nowak Enterprises operates six franchised restaurants. This organization is the 
 |---|---|---|
 | `.github` | Github teams and assets | Active |
 | `fail-lert` | Fail-Lert App | Active |
-| `fail-lert-teams` | Fail-Lert Teams (Enterprise management) | In development |
-| `fail-lert-website` | Fail-Lert Front End Website | In development |
+| `fail-lert-teams` | Fail-Lert Teams (Enterprise management) | Development |
+| `fail-lert-website` | Fail-Lert (Website) | Development |
 
 ## Getting started
 
